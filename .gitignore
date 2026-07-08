@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+ vehicle_logs.db
+uploads/
+*.mp4
+*.MOV
+static/snapshots/
